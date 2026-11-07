@@ -62,6 +62,26 @@ export const projects = [
     description: 'A high-fidelity animation-driven web experience inspired by K72, using custom GSAP timelines and smooth-scrolling interactions to create fluid motion sequences.',
     stack: ['React.js', 'Node.js', 'Express.js', 'GSAP', 'Locomotive Scroll', 'Tailwind CSS'],
     visual: 'motion'
+  },
+  {
+    number: '05', title: 'Roamstead', subtitle: 'Travel and stay experiences', category: 'TRAVEL Â· WEBSITE',
+    description: 'A travel and stay experience presented through the Roamstead website.',
+    stack: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'CSS3', 'Vercel'], live: 'https://roamstead-mu.vercel.app/', visual: 'roamstead'
+  },
+  {
+    number: '06', title: 'Cine Search', subtitle: 'Search for movies', category: 'ENTERTAINMENT Â· WEB APP',
+    description: 'A movie search experience for discovering films.',
+    stack: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'CSS3', 'Netlify'], live: 'https://cinesearchmovies.netlify.app/', visual: 'cine'
+  },
+  {
+    number: '07', title: 'Nature Pulse Travels', subtitle: 'Travel experiences inspired by nature', category: 'TRAVEL Â· WEBSITE',
+    description: 'A travel website showcasing nature-inspired travel experiences.',
+    stack: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'CSS3', 'Netlify'], live: 'https://naturepulsetravels.netlify.app/', visual: 'nature'
+  },
+  {
+    number: '08', title: 'Snipnix', subtitle: 'Explore Snipnix', category: 'WEB PROJECT',
+    description: 'Explore the Snipnix website.',
+    stack: ['HTML5', 'CSS3', 'JavaScript'], live: 'https://snipnix.netlify.app/', visual: 'snipnix'
   }
 ];
 
