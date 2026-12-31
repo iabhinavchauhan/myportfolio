@@ -22,7 +22,7 @@ export default function Projects() {
   const [showAll, setShowAll] = useState(false);
   const visibleProjects = showAll ? projects : projects.slice(0, 4);
   return <section className="section-shell content-section projects-section" id="projects">
-    <SectionHeading eyebrow="SELECTED WORK" title={<>A few things I've<br /><span>put into the world.</span></>} description="A selection of projects spanning full-stack development, business platforms, and motion-led interfaces." number="04" />
+    <SectionHeading eyebrow="SELECTED WORK" title={<>A few things I've<br /><span>put into the world.</span></>} description="A selection of projects spanning full-stack development, business platforms, and motion-led interfaces." number="05" />
     <div className="projects-grid reveal">{visibleProjects.map((project, index) => <motion.article className={`project-card project-card-${index + 1}`} key={project.number} whileHover={{ y: -6 }} transition={{ duration: 0.25 }}>
       <button className="project-visual-button" onClick={() => setActive(project)} aria-label={`View details for ${project.title}`}><ProjectVisual type={project.visual} /></button>
       <div className="project-card-meta"><span>{project.category}</span><span>{project.number} / {String(projects.length).padStart(2, '0')}</span></div>

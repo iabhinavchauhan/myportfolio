@@ -228,11 +228,32 @@ body::before, .ambient {
 }
 .projects-more{display:flex;justify-content:center;margin-top:42px}
 
-.linkedin-about {
-  white-space: pre-line;
-  border-left: 1px solid var(--line);
-  padding-left: 18px;
-  color: #a6afa5;
+.focus-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.focus-card {
+  position: relative;
+  min-height: 155px;
+  padding: 24px;
+  border: 1px solid var(--line);
+  background: linear-gradient(145deg, rgba(255,255,255,.03), rgba(255,255,255,.005));
+}
+.focus-index {
+  color: var(--green);
+  font: 10px var(--mono);
+}
+.focus-card h3 {
+  margin: 21px 0 9px;
+  font-size: 16px;
+}
+.focus-card p {
+  max-width: 470px;
+  margin: 0;
+  color: #9ba49b;
+  font-size: 12px;
+  line-height: 1.8;
 }
 
 /* Animated developer workspace in the hero */
@@ -425,3 +446,9 @@ body::before, .ambient {
 .palm span{left:34px;top:5px;transform:rotate(48deg);background:linear-gradient(130deg,#d1df8a,#397750)}
 .palm-right{left:auto;right:8%;bottom:5%;transform:scale(.78) scaleX(-1)}
 .nature-label{z-index:3}
+
+@media (max-width: 680px) {
+  .focus-grid { grid-template-columns: 1fr; gap: 10px; }
+  .focus-card { min-height: auto; padding: 20px; }
+  .focus-card h3 { margin-top: 15px; }
+}

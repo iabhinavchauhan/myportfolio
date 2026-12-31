@@ -8,33 +8,7 @@ export const profile = {
   leetcode: 'https://leetcode.com/u/iabhinavchauhan/',
   portfolio: 'https://abhinavchauhan.pages.dev',
   title: 'Full-Stack Developer',
-  summary: 'Results-driven Computer Science Engineering graduate and Full-Stack Developer specializing in the MERN stack. Delivered 5+ production-grade web applications and improved development efficiency by up to 30% through AI-assisted engineering workflows. Proven track record of shipping scalable, maintainable code in fast-paced, remote individual-contributor roles.',
-  linkedinAbout: `I am a Computer Science and Engineering graduate with practical experience in software development, IT solutions, ERP operations, and business processes.
-
-I have hands-on experience in developing web applications and working with frontend and full-stack technologies. I am also interested in data analysis, business operations, ERP solutions, and process management.
-
-Technical Skills:
-- Programming: JavaScript, Java, Python, SQL
-- Frontend: HTML5, CSS3, React.js, Tailwind CSS
-- Backend: Node.js, Express.js, REST APIs
-- Database: MongoDB, Mongoose, SQL
-- Tools: Git, GitHub, VS Code, Postman
-- Business & Analytics: Microsoft Excel, Data Analysis, ERP Operations, Reporting
-
-Professional Experience:
-I have gained practical experience through software development, internship, apprenticeship, and ERP-related work with organizations including Percos and Vypax Technologies.
-
-Areas of Interest:
-- IT & Software Development
-- MERN Stack & Frontend Development
-- Data Analysis & MIS Reporting
-- ERP Implementation & Operations
-- Business Analysis & Business Operations
-- IT Support & Back Office Operations
-
-I am actively looking for full-time opportunities where I can apply my technical knowledge, analytical abilities, and problem-solving skills while continuing to grow professionally.
-
-Open to opportunities across India, particularly Delhi NCR, Noida, Gurugram, Dehradun, and remote positions.`
+  summary: 'Results-driven Computer Science Engineering graduate and Full-Stack Developer specializing in the MERN stack. Delivered 5+ production-grade web applications and improved development efficiency by up to 30% through AI-assisted engineering workflows. Proven track record of shipping scalable, maintainable code in fast-paced, remote individual-contributor roles.'
 };
 
 export const skillGroups = [
