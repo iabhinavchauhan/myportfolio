@@ -1,4 +1,4 @@
-# Abhinav Chauhan — Animated MERN Portfolio
+# Abhinav Chauhan - Animated MERN Portfolio
 
 A resume-based, responsive portfolio built with React + Vite, Express, GSAP, Framer Motion, and React Three Fiber. The contact form sends messages directly to the configured inbox through the Render-hosted backend using SMTP. **There is no database or MongoDB dependency.**
 

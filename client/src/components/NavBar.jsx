@@ -6,7 +6,7 @@ const links = [['About', '#about'], ['Skills', '#skills'], ['Experience', '#expe
 export default function NavBar() {
   const [open, setOpen] = useState(false);
   return <header className="site-header">
-    <a className="brand" href="#home" aria-label="Abhinav Chauhan home"><span className="brand-mark">A<span>.</span></span><span className="brand-name">ABHINAV<br /><small>CHAUHAN</small></span></a>
+    <a className="brand" href="#home" aria-label="Abhinav Chauhan home"><span className="brand-mark">AC</span><span className="brand-name">ABHINAV<br /><small>CHAUHAN</small></span></a>
     <nav className={open ? 'nav-links nav-open' : 'nav-links'} id="main-navigation" aria-label="Main navigation">
       {links.map(([label, href]) => <a key={href} href={href} onClick={() => setOpen(false)}>{label}</a>)}
       <a className="nav-contact" href="#contact" onClick={() => setOpen(false)}>Let’s talk <ArrowUpRight size={15} /></a>

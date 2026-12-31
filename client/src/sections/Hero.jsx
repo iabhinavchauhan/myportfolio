@@ -11,7 +11,7 @@ export default function Hero() {
         Building digital<br />experiences that <em>move.</em>
       </motion.h1>
       <motion.p className="hero-description" initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.4 }}>
-        I’m <strong>{profile.name}</strong> — a full-stack developer focused on scalable web applications, thoughtful interfaces, and expressive motion.
+        I’m <strong>{profile.name}</strong> - a full-stack developer focused on scalable web applications, thoughtful interfaces, and expressive motion.
       </motion.p>
       <motion.div className="hero-actions" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.55 }}>
         <a className="button button-primary" href="#projects">Explore projects <ArrowUpRight size={17} /></a>
@@ -27,6 +27,6 @@ export default function Hero() {
       <div className="art-caption"><span className="caption-line" /><span>Turning ideas into<br />interactive experiences.</span><ArrowDownRight size={18} /></div>
       <div className="orbit-tag orbit-tag-a">REACT / NODE</div><div className="orbit-tag orbit-tag-b">MOTION + CODE</div>
     </motion.div>
-    <div className="hero-bottom"><span>SCROLL TO EXPLORE</span><div className="scroll-line"><span /></div><span>29° 58' N — 78° 08' E</span></div>
+    <div className="hero-bottom"><span>SCROLL TO EXPLORE</span><div className="scroll-line"><span /></div><span>29° 58' N - 78° 08' E</span></div>
   </section>;
 }
